@@ -1406,7 +1406,34 @@ ul, ol {
 }
 
 /* ==========================================================================
-   H. SECTION KONTAK
+   H. SECTION DAFTAR EMAIL (BREVO)
+   ========================================================================== */
+.email-signup-section .section-header {
+  margin-bottom: 40px;
+}
+
+.email-signup-card {
+  max-width: 640px;
+  margin: 0 auto;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: 32px 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.email-signup-iframe {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: 600px;
+  min-height: 600px;
+  margin: 0 auto;
+  border: none;
+}
+
+/* ==========================================================================
+   I. SECTION KONTAK
    ========================================================================== */
 .contact-grid {
   display: grid;
@@ -1955,6 +1982,15 @@ ul, ol {
 
   .order-header-bar {
     padding: 24px 20px;
+  }
+
+  .email-signup-card {
+    padding: 20px 12px;
+  }
+
+  .email-signup-iframe {
+    height: 660px;
+    min-height: 660px;
   }
 
   .floating-whatsapp .floating-wa-tooltip {
